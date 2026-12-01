@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/previews-Blender-E87D0D?logo=blender&logoColor=white" alt="Blender previews">
 </p>
 
-<p align="center"><b>EN</b> | <a href="README.ru.md">RU</a> &nbsp;·&nbsp; <a href="#cutting-files">Cutting files</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#before-cutting">Before cutting</a> &nbsp;·&nbsp; <a href="visualization/README.md">3D previews</a> &nbsp;·&nbsp; <a href="docs/instruction-for-cutting-uk.md">Workshop guide (Ukrainian)</a></p>
+<p align="center"><b>EN</b> | <a href="README.ru.md">RU</a> | <a href="README.ua.md">UA</a> &nbsp;·&nbsp; <a href="#cutting-files">Cutting files</a> &nbsp;·&nbsp; <a href="#quick-start">Quick start</a> &nbsp;·&nbsp; <a href="#before-cutting">Before cutting</a> &nbsp;·&nbsp; <a href="visualization/README.md">3D previews</a> &nbsp;·&nbsp; <a href="docs/instruction-for-cutting-uk.md">Workshop guide (Ukrainian)</a></p>
 
 ![Photoreal render of the Waveshare 7B display in an exploded clear acrylic case](visualization/waveshare-7b/waveshare-7b-photoreal.png)
 

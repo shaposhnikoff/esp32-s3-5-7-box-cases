@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/previews-Blender-E87D0D?logo=blender&logoColor=white" alt="Превью в Blender">
 </p>
 
-<p align="center"><a href="README.md">EN</a> | <b>RU</b> &nbsp;·&nbsp; <a href="#файлы-для-резки">Файлы для резки</a> &nbsp;·&nbsp; <a href="#быстрый-старт">Быстрый старт</a> &nbsp;·&nbsp; <a href="#перед-резкой">Перед резкой</a> &nbsp;·&nbsp; <a href="visualization/README.md">3D-превью</a> &nbsp;·&nbsp; <a href="docs/instruction-for-cutting-uk.md">Инструкция для мастерской (укр.)</a></p>
+<p align="center"><a href="README.md">EN</a> | <b>RU</b> | <a href="README.ua.md">UA</a> &nbsp;·&nbsp; <a href="#файлы-для-резки">Файлы для резки</a> &nbsp;·&nbsp; <a href="#быстрый-старт">Быстрый старт</a> &nbsp;·&nbsp; <a href="#перед-резкой">Перед резкой</a> &nbsp;·&nbsp; <a href="visualization/README.md">3D-превью</a> &nbsp;·&nbsp; <a href="docs/instruction-for-cutting-uk.md">Инструкция для мастерской (укр.)</a></p>
 
 ![Фотореалистичный рендер дисплея Waveshare 7B в разобранном прозрачном акриловом корпусе](visualization/waveshare-7b/waveshare-7b-photoreal.png)
 
